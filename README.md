@@ -1,16 +1,40 @@
-## Hi there 👋
+## Hello world :wave:, I'm Matheus Cabral:
 
-<!--
-**code-math-cb/code-math-cb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a *FullStack and Mobile  Software Engineer*,  always eager to learn and grow in my craft.
 
-Here are some ideas to get you started:
+## Techs:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*:pushpin:Front-end:* HTML, CSS , JS , React
+
+*:pushpin:Mobile:* Kotlin , Java , Flutter
+
+*:pushpin:Back-end:* Python, java, C#
+
+*:test_tube:Tests:* Flutter, Android studio
+
+*:hammer_and_wrench:Tools:* VS Code, Flutter
+
+*:paintbrush:UX/UI:* Figma, adobe XD
+
+*:books:Libs:*  
+- Shadcn UI , Ant Design (AntD)  
+- Django, Flask, Spring, ExpressJS, Laravel, Ruby on Rails 
+-  Oracle, MySQL, Microsoft SQL Server  
+- Document360, Nuclino
+
+*:mag_right:Studying:* ruby , react native
+  
+## Connect with me: 
+<div>
+  <a href="mailto:contatomatheusoficial0@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/matheus-cabral-77b707233/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.instagram.com/[seu-instagram]" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+</div>
+
+##
+
+<div>
+  <a href="https://github.com/code-math-cb">
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=code-math-cb&show_icons=true&hide_border=true&count_private=true&theme=dark&icon_color=fad000"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-math-cb&layout=compact&langs_count=7&theme=dark&hide_border=true"/>
+</div>
